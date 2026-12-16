@@ -33,5 +33,8 @@ Meu objetivo é construir aplicativos **robustos, fortes e realmente úteis** pa
 ## Aprendendo agora
 Lovable · Replit · Cursor · Supabase · agentes de WhatsApp · Hotmart
 
+## Vamos conversar?
+Quer falar sobre um problema real que poderia virar solução, ou sobre uma oportunidade de projeto? **Me chama na DM do Instagram [@usa.developer](https://www.instagram.com/usa.developer/)** — respondo pessoalmente.
+
 ## Onde me encontrar
 - Instagram: [@usa.developer](https://www.instagram.com/usa.developer/) — vídeos ensinando cada solução, com link gratuito para testar na bio
