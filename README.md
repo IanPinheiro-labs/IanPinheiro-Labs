@@ -1,6 +1,6 @@
 # Olá, eu sou o Ian Pinheiro 👋
 
-Estou **aprendendo a criar soluções com inteligência artificial** — e tenho muito interesse nesse assunto. Meu foco: problemas reais da vida no Maranhão, transformados em aplicativos que qualquer pessoa pode testar de graça.
+Estou **aprendendo a criar soluções com inteligência artificial** — e tenho muito interesse nesse assunto. Meu foco: problemas reais da vida no Maranhão, transformados em aplicativos que qualquer pessoa pode testar de graça. Levo o aprendizado a sério: testo o que gero, explico o método e melhoro um aplicativo por dia.
 
 > **Aviso honesto:** tudo aqui é inspiração e estudo para tentar resolver problemas reais. Não são aplicativos terminados, não são soluções prontas e **nada está à venda**. Os links são gratuitos para testar e opinar.
 
@@ -20,6 +20,15 @@ Estou **aprendendo a criar soluções com inteligência artificial** — e tenho
 - ☀️ **SolarCalc** — orçamento de energia solar e bomba solar com CEP automático · [testar grátis](https://muse.ai/s/solarcalc-kn71omxzjrxtxi/WgXp4juS2e-VdtrgjVF2-IrUAcCg827wDMGjTMN5SRI)
 
 Cada solução tem seu próprio repositório, com comentários explicando como funciona para quem está avaliando.
+
+## O que eu já sei fazer
+- Transformar problema real em protótipo funcional com ajuda de IA
+- Revisar e testar o que foi gerado (fórmulas, fronteiras e preços conferidos antes de publicar)
+- Publicar link gratuito para testar e explicar o método em vídeo e no GitHub
+- Melhorar um aplicativo por dia, registrando cada melhoria
+
+## Para onde estou indo
+Meu objetivo é construir aplicativos **robustos, fortes e realmente úteis** para as pessoas. Ainda estou aprendendo a parte de segurança profissional e escala — não finjo que já domino isso. É exatamente o que estou estudando agora, com muito interesse.
 
 ## Aprendendo agora
 Lovable · Replit · Cursor · Supabase · agentes de WhatsApp · Hotmart
