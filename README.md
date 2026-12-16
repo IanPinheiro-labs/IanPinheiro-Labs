@@ -1,6 +1,6 @@
 # Olá, eu sou o Ian Pinheiro 👋
 
-Estou **aprendendo a criar soluções com inteligência artificial** — e tenho muito interesse nesse assunto. Meu foco: problemas reais da vida no Maranhão, transformados em aplicativos que qualquer pessoa pode testar de graça. Levo o aprendizado a sério: testo o que gero, explico o método e melhoro um aplicativo por dia.
+Estou **aprendendo a criar soluções com inteligência artificial** — e tenho muito interesse nesse assunto. Meu foco: problemas reais do dia a dia, transformados em aplicativos que qualquer pessoa pode testar de graça. Levo o aprendizado a sério: testo o que gero, explico o método e melhoro um aplicativo por dia.
 
 > **Aviso honesto:** tudo aqui é inspiração e estudo para tentar resolver problemas reais. Não são aplicativos terminados, não são soluções prontas e **nada está à venda**. Os links são gratuitos para testar e opinar.
 
