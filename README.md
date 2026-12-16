@@ -4,6 +4,8 @@ Estou **aprendendo a criar soluções com inteligência artificial** — e tenho
 
 > **Aviso honesto:** tudo aqui é inspiração e estudo para tentar resolver problemas reais. Não são aplicativos terminados, não são soluções prontas e **nada está à venda**. Os links são gratuitos para testar e opinar.
 
+🌐 **Portfólio web:** https://ianpinheiro-labs.github.io/IanPinheiro-Labs/
+
 ## Como eu trabalho
 1. Tenho uma ideia de problema real
 2. Crio um protótipo (muitas vezes com ajuda de IA)
