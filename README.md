@@ -18,6 +18,7 @@ Estou **aprendendo a criar soluções com inteligência artificial** — e tenho
 - 🚗 **[Controle de Portaria](https://github.com/IanPinheiro-labs/Controle-Portaria)** — controle de entrada e saída de veículos com semáforo de tempo fora, relatório do turno e dados só no aparelho · [testar grátis](https://muse.ai/s/controle-de-portaria-jxu71nc8xpwxrxt/JKXpV3pjQEhstb4RRrdLh-RMVGmXKd3g927g8nWd11Q)
 - 💺 **[Escolha Sua Poltrona](https://github.com/IanPinheiro-labs/Escolha-Sua-Poltrona)** — escolha 3D de poltrona de ônibus antes de pagar, com preço transparente por lugar e vista de perto da poltrona · [testar grátis](https://muse.ai/s/escolha-sua-poltrona-bxg71nxhwhxbjv/QKi43OG2i4UWH9_ExsSJq95smnTFdl4wn82b9BSSepg)
 - ☀️ **[SolarCalc](https://github.com/IanPinheiro-labs/solarcalc)** — orçamento de energia solar e bomba solar com a conta aberta (payback, custo de disponibilidade e Fio B explicados) e a economia acumulada em 12 meses · [testar grátis](https://muse.ai/s/solarcalc-kn71omxzjrxtxi/WgXp4juS2e-VdtrgjVF2-IrUAcCg827wDMGjTMN5SRI)
+- 🏖️ **[Cardápio de Praia Interativo](https://github.com/IanPinheiro-labs/cardapio-praia-interativo)** — cardápio web para restaurantes de praia com busca, montar pedido e sinalização de mesa verde/vermelho para chamar o garçom · [testar grátis](https://muse.ai/s/cardapio-de-praia-interativo-xng73xaixlpxoxjd/1DTd-hu1mtlFvtyZRZ1i78pKZGjNtDNgHZxKo0Y3rh4)
 
 Cada solução tem seu próprio repositório, com comentários explicando como funciona para quem está avaliando.
 
