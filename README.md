@@ -14,7 +14,7 @@ Estou **aprendendo a criar soluções com inteligência artificial** — e tenho
 5. **Melhoro um aplicativo por dia** e registro cada melhoria aqui no GitHub
 
 ## Minhas soluções
-- 🐂 **[PastoCalc](https://github.com/IanPinheiro-labs/pastocalc)** — calculadora de pasto para pecuaristas (UA, lotação × capacidade de suporte; métodos da Embrapa) · [testar grátis](https://pastocalc.lovable.app)
+- 🐂 **[PastoCalc](https://github.com/IanPinheiro-labs/pastocalc)** — calculadora de pasto para pecuaristas em fluxo guiado de 4 passos, com resultado em semáforo (UA, lotação × capacidade de suporte; métodos da Embrapa) · [testar grátis](https://pastocalc.lovable.app)
 - 🚗 **[Controle de Portaria](https://github.com/IanPinheiro-labs/Controle-Portaria)** — controle de entrada e saída de veículos com semáforo de tempo fora, relatório do turno e dados só no aparelho · [testar grátis](https://muse.ai/s/controle-de-portaria-jxu71nc8xpwxrxt/JKXpV3pjQEhstb4RRrdLh-RMVGmXKd3g927g8nWd11Q)
 - 💺 **[Escolha Sua Poltrona](https://github.com/IanPinheiro-labs/Escolha-Sua-Poltrona)** — escolha 3D de poltrona de ônibus antes de pagar, com preço transparente por lugar e vista de perto da poltrona · [testar grátis](https://muse.ai/s/escolha-sua-poltrona-bxg71nxhwhxbjv/QKi43OG2i4UWH9_ExsSJq95smnTFdl4wn82b9BSSepg)
 - ☀️ **[SolarCalc](https://github.com/IanPinheiro-labs/solarcalc)** — orçamento de energia solar e bomba solar com a conta aberta (payback, custo de disponibilidade e Fio B explicados) e a economia acumulada em 12 meses · [testar grátis](https://muse.ai/s/solarcalc-kn71omxzjrxtxi/WgXp4juS2e-VdtrgjVF2-IrUAcCg827wDMGjTMN5SRI)
